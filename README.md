@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:3B1F7A,100:8B5CF6&height=190&section=header&text=Customer%20Churn%20Prediction&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=Random%20Forest%20%C2%B7%2079.63%25%20Test%20Accuracy&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Customer Churn Prediction"/>
+
+</div>
+
 # Customer Churn Prediction
 
 An end-to-end machine learning notebook predicting telecom customer churn using a **Random Forest Classifier** on **7,043 customer records** across **21 features**.
@@ -39,6 +45,11 @@ An end-to-end machine learning notebook predicting telecom customer churn using 
 | **Weighted Avg** | 0.78 | 0.80 | 0.78 | 1,409 |
 
 **Confusion Matrix:**
+
+<div align="center">
+  <img src="docs/confusion_matrix.png" width="520" alt="Random Forest Confusion Matrix" />
+</div>
+
 
 | | Predicted: No Churn | Predicted: Churn |
 | :--- | :---: | :---: |
